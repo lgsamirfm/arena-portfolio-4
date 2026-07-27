@@ -15,7 +15,7 @@ export default function Hero() {
 
       {/* Left — intro copy */}
       <div
-        className="animate-rise z-20 max-w-[22rem] text-center lg:absolute lg:top-1/2 lg:left-14 lg:-translate-y-[38%] lg:text-left xl:left-20"
+        className="animate-rise z-20 max-w-[22rem] text-center lg:absolute lg:top-auto lg:bottom-[20%] lg:left-14 lg:max-w-[20rem] lg:text-left xl:left-20 xl:max-w-[22rem]"
         style={{ animationDelay: "220ms" }}
       >
         <h2 className="text-2xl font-semibold tracking-tight sm:text-[26px]">
